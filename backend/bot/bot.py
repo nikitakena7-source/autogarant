@@ -15,7 +15,7 @@ WEBAPP_URL = os.getenv("WEBAPP_URL", "https://google.com")
 
 # Импортируем наши обработчики
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-from handlers import deal_fsm, admin as admin_handlers, main_handlers
+from .handlers import deal_fsm, admin as admin_handlers, main_handlers
 
 
 logging.basicConfig(level=logging.INFO, stream=sys.stdout)
