@@ -6,8 +6,8 @@ from aiogram import Router, types, F
 from aiogram.filters import Command
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 from decimal import Decimal
-from backend.app.db import async_session_factory
-from backend.app.crud import get_platform_stats, update_user_balance, find_user_by_query
+from app.db import async_session_factory
+from app.crud import get_platform_stats, update_user_balance, find_user_by_query
 import os
 
 router = Router()

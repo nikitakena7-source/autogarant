@@ -5,8 +5,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent.parent))
 from aiogram import Router, types, F
 from aiogram.filters import CommandObject, Command
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
-from backend.app.db import async_session_factory
-from backend.app.crud import get_or_create_user, find_user_by_query
+from app.db import async_session_factory
+from app.crud import get_or_create_user, find_user_by_query
 
 router = Router()
 

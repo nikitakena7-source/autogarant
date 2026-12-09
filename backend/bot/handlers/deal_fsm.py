@@ -7,8 +7,8 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 from decimal import Decimal
-from backend.app.db import async_session_factory
-from backend.app.crud import get_or_create_user, create_deal_in_db, find_user_by_query
+from app.db import async_session_factory
+from app.crud import get_or_create_user, create_deal_in_db, find_user_by_query
 
 router = Router()
 
