@@ -6,7 +6,7 @@ from aiogram import Bot, Dispatcher, types
 
 from .background import start_scheduler
 from .routers import auth, wallet, deals, admin
-from bot.bot import dp, bot
+from ..bot.bot import dp, bot
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
